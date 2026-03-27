@@ -51,6 +51,6 @@ After completing Northwestern's MS in Predictive Analytics (2015), I spent years
 
 ## About
 
-**Author:** Jason Snyder  
-**Background:** Northwestern MSPA 2015, Director of Capacity Engineering  
+**Author:** Jason Snyder
+**Background:** Northwestern MSPA 2015, Director of Capacity Engineering
 **GitHub:** [@Analytics-JDS](https://github.com/Analytics-JDS)
