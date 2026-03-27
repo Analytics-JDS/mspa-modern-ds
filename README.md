@@ -4,7 +4,7 @@ A self-directed curriculum bridging 2015-era SAS/R analytics training to modern 
 
 ## What This Project Is
 
-After completing Northwestern's MS in Predictive Analytics (2015), I spent years in analytics leadership roles. This project is my return to hands-on technical work, rebuilding my skills from the ground up with modern tools while leveraging the statistical foundations from MSPA.
+After completing Northwestern's MS in Predictive Analytics (2015), I spent years in analytics leadership roles. This project is my attempt to create a hands-on technical lab and guide for others, rebuilding skills from the ground up with modern tools while leveraging the statistical foundations from MSPA.
 
 ## Technology Mapping
 
