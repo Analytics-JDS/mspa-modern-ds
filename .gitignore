@@ -1,0 +1,47 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === Data files (never commit raw data) ===
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.hdf5
+!tests/fixtures/*.csv
+
+# === Secrets and credentials ===
+.env
+.env.*
+*credentials*
+*secret*
+*password*
+kubeconfig*
+*.pem
+*.key
+
+# === OS files ===
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# === IDE ===
+.vscode/settings.json
+.idea/
+
+# === Build artifacts ===
+dist/
+build/
+*.egg-info/
+node_modules/
+
+# === Logs ===
+*.log
