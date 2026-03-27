@@ -1,0 +1,36 @@
+# Pre-commit hooks — run automatically before every commit
+# Install: pre-commit install
+# Manual run: pre-commit run --all-files
+
+repos:
+  # Strip Jupyter notebook outputs (prevents committing large binary data)
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.7.1
+    hooks:
+      - id: nbstripout
+
+  # General file hygiene
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace      # Remove trailing spaces
+      - id: end-of-file-fixer        # Ensure files end with newline
+      - id: check-yaml               # Validate YAML syntax
+      - id: check-added-large-files  # Prevent committing large files
+        args: ['--maxkb=500']
+      - id: check-merge-conflict     # Catch leftover merge markers
+      - id: detect-private-key       # Catch accidentally committed keys
+
+  # Python code formatting
+  - repo: https://github.com/psf/black
+    rev: 24.4.2
+    hooks:
+      - id: black
+        language_version: python3
+
+  # YAML linting (for K8s manifests)
+  - repo: https://github.com/adrienverge/yamllint
+    rev: v1.35.1
+    hooks:
+      - id: yamllint
+        args: [-d, relaxed]
